@@ -4,7 +4,8 @@ import { usePathname } from "next/navigation";
 import React from "react";
 import { motion } from "framer-motion";
 import { Button } from "@heroui/react";
-import { IoPersonOutline, IoSearch } from "react-icons/io5";
+import { MdTravelExplore } from "react-icons/md";
+import { IoSearch } from "react-icons/io5";
 
 const Navbar = () => {
 
@@ -12,6 +13,7 @@ const Navbar = () => {
         <li ><Link  href="/" className={usePathname === "/" ? "bg-[#244D3F] text-white" : ""}>Home</Link></li>
         <li><Link className={usePathname === "/destinations" ? "bg-[#244D3F] text-white" : ""} href="/destinations">Destinations</Link></li>
         <li><Link className={usePathname === "/bookings" ? "bg-[#244D3F] text-white" : ""} href="/bookings">My Bookings</Link></li>
+        <li><Link className={usePathname === "/bookings" ? "bg-[#244D3F] text-white" : ""} href="/add-destination">Add Destination</Link></li>
     </>
 
   return (
@@ -50,8 +52,9 @@ const Navbar = () => {
           </div>
         </div>
 
-        <div>
-          <a className="btn btn-ghost text-xl">SAFAR</a>
+        <div className="">
+          <a className="btn btn-ghost text-2xl sm:text-3xl text-cyan-500">SAFAR<span className="text-2xl sm:text-3xl"> <MdTravelExplore /></span></a>
+         
         </div>
         <div className="navbar-end gap-5">
             <motion.button 
@@ -72,7 +75,7 @@ const Navbar = () => {
               </Link> */}
               <Link href={"/signin"}>
                 <motion.div whileHover={{ y: -2 }} whileTap={{ y: 0 }}>
-                  <Button size="sm" className="rounded-md bg-sun-yellow text-sun-dark font-bold px-3 md:px-6 shadow-md hover:bg-sun-yellow-hover min-w-0">
+                  <Button size="sm" className="rounded-md bg-cyan-500 text-sun-dark font-bold px-3 md:px-6 shadow-md hover:bg-sun-yellow-hover min-w-0">
                     Login
                   </Button>
                 </motion.div>
