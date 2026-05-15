@@ -8,6 +8,7 @@ import { Button } from "@heroui/react";
 
 const DestinationCard = ({ destination }) => {
   const {
+    _id,
     destinationName,
     country,
     category,
@@ -50,7 +51,7 @@ const DestinationCard = ({ destination }) => {
 
         </div>
         <div>
-            <Link href={''}><Button variant="outline" className='text-[#15A1BF] font-extrabold text-'>BOOK NOW<FaArrowUp /></Button></Link>
+            <Link href={`/destinations/${_id}`}><Button variant="outline" className='text-[#15A1BF] font-extrabold text-'>BOOK NOW<span className="text-[#15A1BF] text-lg">↗</span></Button></Link>
         </div>
       </div>
     </div>
