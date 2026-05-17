@@ -12,7 +12,7 @@
 // const BookingDetailsPage = async ({ params }) => {
 //   const { id } = await params;
 
-//   const res = await fetch(`http://localhost:4000/booking/${id}`);
+//   const res = await fetch(`${process.env.NEXT_PUBLIC_SERVER_URL}/booking/${id}`);
 //   const destination = await res.json();
 
 //   return (

@@ -26,8 +26,8 @@ const DestinationCard = ({ destination }) => {
         <div className="relative w-full h-56">
           <Image
             alt={destinationName}
-            src={imageUrl}
-            fill
+            src={imageUrl.trimStart()}
+            fill         
             className="object-cover"
           />
         </div>

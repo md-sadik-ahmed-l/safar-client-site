@@ -9,9 +9,17 @@ const BookingsPage = async () => {
   });
   const user = session?.user;
 
-  console.log(user)
+//   console.log(user)
 
-  const res = await fetch(`http://localhost:4000/booking/user/${user?.id}`);
+    const {token} = await auth.api.getToken({
+        headers: await headers()
+    })
+
+  const res = await fetch(`${process.env.NEXT_PUBLIC_SERVER_URL}/booking/user/${user?.id}`, {
+    headers:{
+        authorization: `Bearer ${token}`
+    }
+  });
   const bookingsData = await res.json();
 
   return (

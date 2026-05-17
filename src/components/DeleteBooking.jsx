@@ -9,7 +9,7 @@ const DeleteBooking = ({bookingData}) => {
     const bookingId = _id;
 
     const handleDeleteBooking =async()=>{
-        const res = await fetch(`http://localhost:4000/booking/${bookingId}`, {
+        const res = await fetch(`${process.env.NEXT_PUBLIC_SERVER_URL}/booking/${bookingId}`, {
             method: "DELETE",
             headers:{
                 'content-type' : 'application/json'
