@@ -42,7 +42,7 @@ export function DeleteDestination({ destination }) {
               <AlertDialog.Heading>Delete this item?</AlertDialog.Heading>
             </AlertDialog.Header>
             <AlertDialog.Body>
-              <p>{destinationName} is permanent deleted</p>
+              <p>{destinationName} is permanent deleted?</p>
             </AlertDialog.Body>
             <AlertDialog.Footer>
               <Button slot="close" variant="tertiary">
